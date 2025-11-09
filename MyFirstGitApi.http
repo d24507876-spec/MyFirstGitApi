@@ -1,0 +1,6 @@
+@MyFirstGitApi_HostAddress = http://localhost:5017
+
+GET {{MyFirstGitApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
